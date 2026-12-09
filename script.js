@@ -1,9 +1,9 @@
 
 const portraits=[
- {name:'Riso Duo Print',file:'assets/risograph.jpg',note:'Two-colour risograph · indigo & terracotta'},
- {name:'Dusk Editorial',file:'assets/editorial.jpg',note:'Cinematic portrait · evening light'},
- {name:'Charcoal & Ink',file:'assets/charcoal.jpg',note:'Gestural charcoal · graphite study'},
- {name:'Gilded Oil',file:'assets/oil.jpg',note:'Impasto oil · warm chiaroscuro'}
+ {name:'Riso Duo Print',file:'risograph.jpg',note:'Two-colour risograph · indigo & terracotta'},
+ {name:'Dusk Editorial',file:'editorial.jpg',note:'Cinematic portrait · evening light'},
+ {name:'Charcoal & Ink',file:'charcoal.jpg',note:'Gestural charcoal · graphite study'},
+ {name:'Gilded Oil',file:'oil.jpg',note:'Impasto oil · warm chiaroscuro'}
 ];
 let current=0, timer=null;
 const img=document.querySelector('#principalPortrait');
